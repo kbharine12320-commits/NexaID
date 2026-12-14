@@ -1,0 +1,1130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaID | Dashboard</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="dashstyle.css">
+</head>
+
+<body>
+
+<div class="dashboard-wrapper">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">
+                <i class="bi bi-shield-lock-fill"></i>
+            </div>
+            <div>
+                <h4>NexaID</h4>
+                <span>Digital Identity Platform</span>
+            </div>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">
+                <i class="bi bi-person-fill"></i>
+            </div>
+            <div>
+                <h6 id="dashboardUserName">User Name</h6>
+                <span id="dashboardUserRole">User</span>
+            </div>
+        </div>
+
+        <!-- USER NAVIGATION -->
+        <nav class="sidebar-nav user-only">
+            <p class="nav-heading">MY WORKSPACE</p>
+
+            <a href="#overview" class="nav-link active">
+                <i class="bi bi-grid"></i> Overview
+            </a>
+            <a href="#identity" class="nav-link">
+                <i class="bi bi-fingerprint"></i> My Identity
+            </a>
+            <a href="#assets" class="nav-link">
+                <i class="bi bi-wallet2"></i> My Assets
+            </a>
+            <a href="#requests" class="nav-link">
+                <i class="bi bi-file-earmark-text"></i> Access Requests
+            </a>
+            <a href="#transactions" class="nav-link">
+                <i class="bi bi-arrow-left-right"></i> Activity History
+            </a>
+            <a href="#settings" class="nav-link">
+                <i class="bi bi-gear"></i> Settings
+            </a>
+        </nav>
+
+        <!-- MANAGER NAVIGATION -->
+        <nav class="sidebar-nav manager-only">
+            <p class="nav-heading">MANAGEMENT</p>
+
+            <a href="#overview" class="nav-link active">
+                <i class="bi bi-grid"></i> Overview
+            </a>
+            <a href="#managerAssets" class="nav-link">
+                <i class="bi bi-box-seam"></i> Assigned Assets
+            </a>
+            <a href="#managerAllocation" class="nav-link">
+                <i class="bi bi-diagram-3"></i> Asset Allocation
+            </a>
+            <a href="#managerRequests" class="nav-link">
+                <i class="bi bi-inbox"></i> Pending Requests
+            </a>
+            <a href="#managerActivity" class="nav-link">
+                <i class="bi bi-activity"></i> Management Activity
+            </a>
+            <a href="#settings" class="nav-link">
+                <i class="bi bi-gear"></i> Settings
+            </a>
+        </nav>
+
+        <!-- AUDITOR NAVIGATION -->
+        <nav class="sidebar-nav auditor-only">
+            <p class="nav-heading">AUDIT CENTRE</p>
+
+            <a href="#overview" class="nav-link active">
+                <i class="bi bi-grid"></i> Overview
+            </a>
+            <a href="#audit" class="nav-link">
+                <i class="bi bi-journal-text"></i> Audit Logs
+            </a>
+            <a href="#userActivities" class="nav-link">
+                <i class="bi bi-people"></i> User Activities
+            </a>
+            <a href="#assetRecords" class="nav-link">
+                <i class="bi bi-box-seam"></i> Asset Records
+            </a>
+            <a href="#accessReports" class="nav-link">
+                <i class="bi bi-file-earmark-check"></i> Access Reports
+            </a>
+            <a href="#identityChanges" class="nav-link">
+                <i class="bi bi-fingerprint"></i> Identity Changes
+            </a>
+            <a href="#settings" class="nav-link">
+                <i class="bi bi-gear"></i> Settings
+            </a>
+        </nav>
+
+        <!-- ADMIN NAVIGATION -->
+        <nav class="sidebar-nav admin-only">
+            <p class="nav-heading">ADMIN CONTROL</p>
+
+            <a href="#overview" class="nav-link active">
+                <i class="bi bi-grid"></i> Overview
+            </a>
+            <a href="#adminManagement" class="nav-link">
+                <i class="bi bi-people"></i> User Management
+            </a>
+            <a href="#roleManagement" class="nav-link">
+                <i class="bi bi-shield-check"></i> Role Management
+            </a>
+            <a href="#assets" class="nav-link">
+                <i class="bi bi-box-seam"></i> Asset Management
+            </a>
+            <a href="#requests" class="nav-link">
+                <i class="bi bi-inbox"></i> Access Approvals
+            </a>
+            <a href="#audit" class="nav-link">
+                <i class="bi bi-journal-text"></i> Audit Logs
+            </a>
+            <a href="#transactions" class="nav-link">
+                <i class="bi bi-arrow-left-right"></i> Activity Records
+            </a>
+            <a href="#settings" class="nav-link">
+                <i class="bi bi-gear"></i> Settings
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="nexa.html" id="logoutButton" class="logout-button">
+                <i class="bi bi-box-arrow-left"></i>
+                Logout
+            </a>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div>
+                <h5 id="topbarUserName">Welcome back!</h5>
+                <p id="topbarUserRole">Your digital workspace</p>
+            </div>
+
+            <div class="topbar-actions">
+                <button class="icon-button" type="button" aria-label="Notifications">
+                    <i class="bi bi-bell"></i>
+                </button>
+
+                <div class="topbar-avatar">
+                    <i class="bi bi-person-fill"></i>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- OVERVIEW -->
+        <section id="overview" class="dashboard-section">
+
+            <div class="welcome-banner">
+                <div>
+                    <span class="welcome-label">NEXAID WORKSPACE</span>
+                    <h2>Welcome back, <span id="welcomeUserName">User</span>!</h2>
+                    <p>Manage your digital identity, assets and access activities.</p>
+                </div>
+
+                <div class="welcome-icon">
+                    <i class="bi bi-shield-lock"></i>
+                </div>
+            </div>
+
+
+            <!-- USER OVERVIEW -->
+            <div class="role-user user-only">
+
+                <div class="section-heading">
+                    <div>
+                        <h4>Your Workspace</h4>
+                        <p>Here's an overview of your account.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            <i class="bi bi-fingerprint"></i>
+                        </div>
+                        <div>
+                            <p>My Identity</p>
+                            <h3 id="identityCount">1</h3>
+                            <span>Digital identity</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="bi bi-wallet2"></i>
+                        </div>
+                        <div>
+                            <p>My Assets</p>
+                            <h3 id="assetCount">0</h3>
+                            <span>Assigned assets</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon pink">
+                            <i class="bi bi-file-earmark-text"></i>
+                        </div>
+                        <div>
+                            <p>My Requests</p>
+                            <h3 id="requestCount">0</h3>
+                            <span>Access requests</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon cyan">
+                            <i class="bi bi-activity"></i>
+                        </div>
+                        <div>
+                            <p>Recent Activities</p>
+                            <h3 id="activityCount">0</h3>
+                            <span>Recorded activities</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+                    <h5>Quick Access</h5>
+                    <div class="overview-feature-grid">
+
+                        <a href="#identity" class="feature-card">
+                            <i class="bi bi-fingerprint"></i>
+                            <h6>My Identity</h6>
+                            <p>View your digital identity.</p>
+                        </a>
+
+                        <a href="#assets" class="feature-card">
+                            <i class="bi bi-wallet2"></i>
+                            <h6>Digital Assets</h6>
+                            <p>Explore your assigned assets.</p>
+                        </a>
+
+                        <a href="#requests" class="feature-card">
+                            <i class="bi bi-file-earmark-check"></i>
+                            <h6>Access Requests</h6>
+                            <p>Track your access requests.</p>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- MANAGER OVERVIEW -->
+            <div class="role-manager manager-only">
+
+                <div class="section-heading">
+                    <div>
+                        <h4>Management Overview</h4>
+                        <p>Monitor your assigned assets and management activities.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple"><i class="bi bi-box-seam"></i></div>
+                        <div>
+                            <p>Assigned Assets</p>
+                            <h3 id="managerAssetCount">0</h3>
+                            <span>Assets under management</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue"><i class="bi bi-check-circle"></i></div>
+                        <div>
+                            <p>Active Assets</p>
+                            <h3 id="managerActiveCount">0</h3>
+                            <span>Currently active</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon pink"><i class="bi bi-inbox"></i></div>
+                        <div>
+                            <p>Pending Requests</p>
+                            <h3 id="managerPendingCount">0</h3>
+                            <span>Awaiting review</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon cyan"><i class="bi bi-activity"></i></div>
+                        <div>
+                            <p>Activities</p>
+                            <h3 id="managerActivityCount">0</h3>
+                            <span>Management records</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+                    <h5>Management Shortcuts</h5>
+                    <div class="overview-feature-grid">
+                        <a href="#managerAssets" class="feature-card">
+                            <i class="bi bi-box-seam"></i>
+                            <h6>Assigned Assets</h6>
+                            <p>Review managed assets.</p>
+                        </a>
+                        <a href="#managerAllocation" class="feature-card">
+                            <i class="bi bi-diagram-3"></i>
+                            <h6>Asset Allocation</h6>
+                            <p>View asset assignments.</p>
+                        </a>
+                        <a href="#managerRequests" class="feature-card">
+                            <i class="bi bi-inbox"></i>
+                            <h6>Pending Requests</h6>
+                            <p>Review pending items.</p>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- AUDITOR OVERVIEW -->
+            <div class="role-auditor auditor-only">
+
+                <div class="section-heading">
+                    <div>
+                        <h4>Audit Overview</h4>
+                        <p>Review identity, asset and access activity records.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple"><i class="bi bi-journal-text"></i></div>
+                        <div>
+                            <p>Audit Records</p>
+                            <h3 id="auditorLogCount">0</h3>
+                            <span>Recorded activities</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue"><i class="bi bi-people"></i></div>
+                        <div>
+                            <p>User Activities</p>
+                            <h3 id="auditorUserCount">0</h3>
+                            <span>Account records</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon pink"><i class="bi bi-box-seam"></i></div>
+                        <div>
+                            <p>Asset Records</p>
+                            <h3 id="auditorAssetCount">0</h3>
+                            <span>Asset activities</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon cyan"><i class="bi bi-shield-check"></i></div>
+                        <div>
+                            <p>Access Records</p>
+                            <h3 id="auditorAccessCount">0</h3>
+                            <span>Permission activities</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+                    <h5>Monitoring Shortcuts</h5>
+                    <div class="overview-feature-grid">
+                        <a href="#audit" class="feature-card">
+                            <i class="bi bi-journal-text"></i>
+                            <h6>Audit Logs</h6>
+                            <p>Review activity records.</p>
+                        </a>
+                        <a href="#userActivities" class="feature-card">
+                            <i class="bi bi-people"></i>
+                            <h6>User Activities</h6>
+                            <p>Review user records.</p>
+                        </a>
+                        <a href="#accessReports" class="feature-card">
+                            <i class="bi bi-file-earmark-check"></i>
+                            <h6>Access Reports</h6>
+                            <p>Review access activity.</p>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- ADMIN OVERVIEW -->
+            <div class="role-admin admin-only">
+
+                <div class="section-heading">
+                    <div>
+                        <h4>Platform Control Centre</h4>
+                        <p>Manage users, roles, assets and platform activities.</p>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple"><i class="bi bi-people"></i></div>
+                        <div>
+                            <p>Total Users</p>
+                            <h3 id="adminUserCount">0</h3>
+                            <span>Registered accounts</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue"><i class="bi bi-box-seam"></i></div>
+                        <div>
+                            <p>Total Assets</p>
+                            <h3 id="adminAssetCount">0</h3>
+                            <span>Registered assets</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon pink"><i class="bi bi-inbox"></i></div>
+                        <div>
+                            <p>Pending Requests</p>
+                            <h3 id="adminRequestCount">0</h3>
+                            <span>Awaiting approval</span>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon cyan"><i class="bi bi-journal-text"></i></div>
+                        <div>
+                            <p>Audit Records</p>
+                            <h3 id="adminAuditCount">0</h3>
+                            <span>Platform activities</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="content-card">
+                    <h5>Administration Shortcuts</h5>
+                    <div class="overview-feature-grid">
+                        <a href="#adminManagement" class="feature-card">
+                            <i class="bi bi-people"></i>
+                            <h6>User Management</h6>
+                            <p>Manage registered accounts.</p>
+                        </a>
+                        <a href="#roleManagement" class="feature-card">
+                            <i class="bi bi-shield-check"></i>
+                            <h6>Role Management</h6>
+                            <p>Manage user roles.</p>
+                        </a>
+                        <a href="#assets" class="feature-card">
+                            <i class="bi bi-box-seam"></i>
+                            <h6>Asset Management</h6>
+                            <p>Create and assign assets.</p>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- USER IDENTITY -->
+        <section id="identity" class="dashboard-section user-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>My Digital Identity</h3>
+                    <p>View your registered identity information.</p>
+                </div>
+                <span class="status-badge active">Demo Identity</span>
+            </div>
+
+            <div class="identity-card content-card">
+
+                <div class="identity-header">
+                    <div class="identity-avatar">
+                        <i class="bi bi-person-fill"></i>
+                    </div>
+                    <div>
+                        <h4 id="identityName">User Name</h4>
+                        <p id="identityEmail">user@example.com</p>
+                    </div>
+                </div>
+
+                <div class="identity-details">
+                    <div>
+                        <span>Full Name</span>
+                        <h6 id="identityNameDisplay">User Name</h6>
+                    </div>
+
+                    <div>
+                        <span>Email Address</span>
+                        <h6 id="identityEmailDisplay">user@example.com</h6>
+                    </div>
+                </div>
+
+                <div class="did-container">
+                    <span>Decentralized Identifier (DID)</span>
+                    <div class="did-value">
+                        <code id="userDID">did:nexa:demo-identity</code>
+                        <button id="copyDIDButton" class="btn btn-outline-light btn-sm" type="button">
+                            <i class="bi bi-copy"></i> Copy
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ASSETS -->
+        <section id="assets" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Digital Asset Management</h3>
+                    <p>Explore and manage digital asset records.</p>
+                </div>
+
+                <button id="addAssetButton" class="btn btn-primary admin-only" type="button"
+                        data-bs-toggle="modal" data-bs-target="#assetModal">
+                    <i class="bi bi-plus-lg"></i> Add New Asset
+                </button>
+            </div>
+
+            <div id="assetEmptyState" class="empty-state">
+                <i class="bi bi-box-seam"></i>
+                <h5>No Assets Available</h5>
+                <p>Assets assigned to your account will appear here.</p>
+            </div>
+
+            <div id="assetList" class="asset-grid"></div>
+
+        </section>
+
+
+        <!-- USER ACCESS REQUESTS -->
+        <section id="requests" class="dashboard-section user-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>My Access Requests</h3>
+                    <p>Track the status of your access requests.</p>
+                </div>
+
+                <button class="btn btn-primary" type="button"
+                        data-bs-toggle="modal" data-bs-target="#requestModal">
+                    <i class="bi bi-plus-lg"></i> New Request
+                </button>
+            </div>
+
+            <div id="requestEmptyState" class="empty-state">
+                <i class="bi bi-file-earmark-text"></i>
+                <h5>No Requests Yet</h5>
+                <p>Your access requests will appear here.</p>
+            </div>
+
+            <div id="requestList" class="request-list"></div>
+
+        </section>
+
+
+        <!-- MANAGER: ASSIGNED ASSETS -->
+        <section id="managerAssets" class="dashboard-section manager-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Assigned Assets</h3>
+                    <p>Review the assets assigned to your management role.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Asset Name</th>
+                                <th>Asset Type</th>
+                                <th>Assigned User</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="managerAssetTableBody">
+                            <tr>
+                                <td colspan="4" class="text-center">No asset records available.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- MANAGER: ASSET ALLOCATION -->
+        <section id="managerAllocation" class="dashboard-section manager-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Asset Allocation</h3>
+                    <p>View how assets are assigned to platform users.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Asset</th>
+                                <th>Asset Type</th>
+                                <th>Assigned To</th>
+                                <th>Allocation Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="managerAllocationBody">
+                            <tr>
+                                <td colspan="4" class="text-center">No allocation records available.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- MANAGER: PENDING REQUESTS -->
+        <section id="managerRequests" class="dashboard-section manager-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Pending Requests</h3>
+                    <p>Review requests assigned to your management responsibilities.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div id="managerRequestList">
+                    <div class="empty-state">
+                        <i class="bi bi-inbox"></i>
+                        <h5>No Pending Items</h5>
+                        <p>Management requests will appear here.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- MANAGER: ACTIVITY -->
+        <section id="managerActivity" class="dashboard-section manager-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Management Activity</h3>
+                    <p>Review recent asset management records.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div id="managerActivityList" class="activity-list">
+                    <p class="text-muted">No management activity available.</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ADMIN: ACCOUNT MANAGEMENT -->
+        <section id="adminManagement" class="dashboard-section admin-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>User Management</h3>
+                    <p>View and manage registered platform accounts.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+
+                <div class="search-box">
+                    <i class="bi bi-search"></i>
+                    <input type="text" id="accountSearch"
+                           placeholder="Search users by name or email...">
+                </div>
+
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>User Name</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Account Details</th>
+                            </tr>
+                        </thead>
+                        <tbody id="accountTableBody"></tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ADMIN: ROLE MANAGEMENT -->
+        <section id="roleManagement" class="dashboard-section admin-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Role Management</h3>
+                    <p>Review platform roles and assigned permissions.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Role</th>
+                                <th>Description</th>
+                                <th>Access Level</th>
+                            </tr>
+                        </thead>
+                        <tbody id="roleTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- AUDIT LOGS -->
+        <section id="audit" class="dashboard-section admin-auditor-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Audit Logs</h3>
+                    <p>Review recorded platform activities.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+
+                <div id="auditEmptyState" class="empty-state">
+                    <i class="bi bi-journal-text"></i>
+                    <h5>No Audit Records</h5>
+                    <p>Recorded activities will appear here.</p>
+                </div>
+
+                <div id="auditList" class="activity-list"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AUDITOR: USER ACTIVITIES -->
+        <section id="userActivities" class="dashboard-section auditor-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>User Activity Records</h3>
+                    <p>Review account-related activity records.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Activity</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="auditorUserActivityBody">
+                            <tr>
+                                <td colspan="4" class="text-center">No user activity records available.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- AUDITOR: ASSET RECORDS -->
+        <section id="assetRecords" class="dashboard-section auditor-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Asset Records</h3>
+                    <p>Review asset creation and assignment records.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Asset Name</th>
+                                <th>Asset Type</th>
+                                <th>Assigned User</th>
+                                <th>Record Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="auditorAssetRecordsBody">
+                            <tr>
+                                <td colspan="4" class="text-center">No asset records available.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- AUDITOR: ACCESS REPORTS -->
+        <section id="accessReports" class="dashboard-section auditor-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Access Reports</h3>
+                    <p>Review access requests and permission-related records.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Requested Access</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="auditorAccessReportsBody">
+                            <tr>
+                                <td colspan="4" class="text-center">No access reports available.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- AUDITOR: IDENTITY CHANGES -->
+        <section id="identityChanges" class="dashboard-section auditor-only">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Identity Changes</h3>
+                    <p>Review recorded identity-related updates.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Change Type</th>
+                                <th>Date</th>
+                                <th>Record</th>
+                            </tr>
+                        </thead>
+                        <tbody id="auditorIdentityChangesBody">
+                            <tr>
+                                <td colspan="4" class="text-center">No identity changes available.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- TRANSACTION / ACTIVITY RECORDS -->
+        <section id="transactions" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Activity Records</h3>
+                    <p>View available activity records in this demo platform.</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+
+                <div id="transactionEmptyState" class="empty-state">
+                    <i class="bi bi-arrow-left-right"></i>
+                    <h5>No Activity Records</h5>
+                    <p>Available activity records will appear here.</p>
+                </div>
+
+                <div id="transactionList" class="activity-list"></div>
+
+                <p class="small text-muted mt-3">
+                    Note: This frontend demonstration displays sample and locally stored
+                    records. It does not perform live blockchain transactions.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SETTINGS -->
+        <section id="settings" class="dashboard-section">
+
+            <div class="section-heading">
+                <div>
+                    <h3>Account Settings</h3>
+                    <p>View your account information.</p>
+                </div>
+            </div>
+
+            <div class="content-card settings-card">
+
+                <div class="settings-row">
+                    <div>
+                        <span>Full Name</span>
+                        <h6 id="settingsUserName">User Name</h6>
+                    </div>
+                    <i class="bi bi-person"></i>
+                </div>
+
+                <div class="settings-row">
+                    <div>
+                        <span>Email Address</span>
+                        <h6 id="settingsUserEmail">user@example.com</h6>
+                    </div>
+                    <i class="bi bi-envelope"></i>
+                </div>
+
+                <div class="settings-row">
+                    <div>
+                        <span>Account Role</span>
+                        <h6 id="settingsUserRole">User</h6>
+                    </div>
+                    <i class="bi bi-shield-check"></i>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>© 2026 NexaID. Digital Identity & Asset Management Platform.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- ACCESS REQUEST MODAL -->
+<div class="modal fade" id="requestModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Request Asset Access</h5>
+                <button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+                <form id="requestAccessForm">
+
+                    <div class="mb-3">
+                        <label for="requestAssetId" class="form-label">Select Asset</label>
+                        <select id="requestAssetId" class="form-select" required>
+                            <option value="">Choose an asset</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="requestedPermission" class="form-label">
+                            Requested Permission
+                        </label>
+                        <select id="requestedPermission" class="form-select" required>
+                            <option value="">Choose permission</option>
+                            <option value="View">View</option>
+                            <option value="Edit">Edit</option>
+                            <option value="Manage">Manage</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Submit Request
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- ADD ASSET MODAL -->
+<div class="modal fade" id="assetModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Add New Digital Asset</h5>
+                <button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+                <form id="assetForm">
+
+                    <div class="mb-3">
+                        <label for="assetName" class="form-label">Asset Name</label>
+                        <input type="text" id="assetName" class="form-control"
+                               placeholder="Enter asset name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="assetType" class="form-label">Asset Type</label>
+                        <select id="assetType" class="form-select" required>
+                            <option value="">Select asset type</option>
+                            <option value="Digital Certificate">Digital Certificate</option>
+                            <option value="Academic Record">Academic Record</option>
+                            <option value="Digital Document">Digital Document</option>
+                            <option value="Digital Artwork">Digital Artwork</option>
+                            <option value="License">License</option>
+                            <option value="Property Record">Property Record</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="assetAssignee" class="form-label">Assign To</label>
+                        <select id="assetAssignee" class="form-select" required>
+                            <option value="">Select a user</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">
+                        Create Asset
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- BOOTSTRAP JAVASCRIPT -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- YOUR EXISTING JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>

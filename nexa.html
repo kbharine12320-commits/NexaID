@@ -1,0 +1,1069 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NexaID | Secure Digital Identity Platform</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =====================================
+         1. HEADER / NAVIGATION
+    ====================================== -->
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+
+                <a class="navbar-brand fw-bold" href="#home">
+                    <span class="brand-icon">N</span>
+                    NexaID
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarMenu"
+                        aria-controls="navbarMenu"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarMenu">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#security">Security</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About Us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact Us</a>
+                        </li>
+
+                        <li class="nav-item ms-lg-3">
+                            <a class="btn btn-primary" href="#login">
+                                Login
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- =====================================
+         2. HOME / HERO SECTION
+    ====================================== -->
+
+    <main>
+
+        <section id="home" class="hero-section">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6">
+
+                        <p class="hero-tag">
+                            SECURE DIGITAL IDENTITY PLATFORM
+                        </p>
+
+                        <h1>
+                            Own Your Identity.
+                            <span>Prove It.</span>
+                            Never Expose It.
+                        </h1>
+
+                        <p class="hero-description">
+                            NexaID is a blockchain-based platform designed
+                            to provide secure digital identity management,
+                            controlled access and digital asset protection.
+                        </p>
+
+                        <a href="#login" class="btn btn-primary btn-lg">
+                            Get Started
+                        </a>
+
+                        <a href="#about" class="btn btn-outline-light btn-lg ms-2">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                    <div class="col-lg-6 text-center">
+
+                        <div class="hero-visual">
+
+                            <div class="hero-logo">
+                                N
+                            </div>
+
+                            <h3>Secure. Decentralized. Transparent.</h3>
+
+                            <p>
+                                Your identity, your control.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             3. LOGIN SECTION
+        ====================================== -->
+
+        <section id="login" class="login-section">
+
+            <div class="container">
+
+                <div class="row justify-content-center">
+
+                    <div class="col-lg-6 col-md-9">
+
+                        <div class="login-card">
+
+                            <div class="text-center mb-4">
+
+                                <div class="login-icon">
+                                    N
+                                </div>
+
+                                <h2>Welcome Back!</h2>
+
+                                <p>
+                                    Sign in to access your secure NexaID account.
+                                </p>
+
+                            </div>
+
+
+                            <!-- LOGIN FORM -->
+
+                            <form id="loginForm">
+
+                                <div class="mb-3">
+
+                                    <label for="loginEmail" class="form-label">
+                                        Username or Email Address
+                                    </label>
+
+                                    <input type="text"
+                                           class="form-control"
+                                           id="loginEmail"
+                                           name="email"
+                                           placeholder="Enter your username or email"
+                                           autocomplete="username"
+                                           required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label for="loginPassword" class="form-label">
+                                        Password
+                                    </label>
+
+                                    <div class="input-group">
+
+                                        <input type="password"
+                                               class="form-control"
+                                               id="loginPassword"
+                                               name="password"
+                                               placeholder="Enter your password"
+                                               autocomplete="current-password"
+                                               required>
+
+                                        <button class="btn btn-outline-secondary"
+                                                type="button"
+                                                id="togglePassword"
+                                                aria-label="Show password">
+
+                                            Show
+
+                                        </button>
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- REMEMBER ME AND FORGOT PASSWORD -->
+
+                                <div class="d-flex justify-content-between
+                                            align-items-center mb-4">
+
+                                    <div class="form-check">
+
+                                        <input class="form-check-input"
+                                               type="checkbox"
+                                               id="rememberMe">
+
+                                        <label class="form-check-label"
+                                               for="rememberMe">
+                                            Remember Me
+                                        </label>
+
+                                    </div>
+
+                                    <a href="#contact" class="forgot-link">
+                                        Forgot Password?
+                                    </a>
+
+                                </div>
+
+
+                                <!-- USER ROLE SELECTION -->
+
+                                <div class="mb-4">
+
+                                    <label class="form-label">
+                                        Select Your Role
+                                    </label>
+
+                                    <div class="role-selection">
+
+                                        <div class="form-check">
+
+                                            <input class="form-check-input"
+                                                   type="radio"
+                                                   name="userRole"
+                                                   id="adminRole"
+                                                   value="Admin"
+                                                   required>
+
+                                            <label class="form-check-label"
+                                                   for="adminRole">
+                                                Admin
+                                            </label>
+
+                                        </div>
+
+                                        <div class="form-check">
+
+                                            <input class="form-check-input"
+                                                   type="radio"
+                                                   name="userRole"
+                                                   id="managerRole"
+                                                   value="Manager">
+
+                                            <label class="form-check-label"
+                                                   for="managerRole">
+                                                Manager
+                                            </label>
+
+                                        </div>
+
+                                        <div class="form-check">
+
+                                            <input class="form-check-input"
+                                                   type="radio"
+                                                   name="userRole"
+                                                   id="auditorRole"
+                                                   value="Auditor">
+
+                                            <label class="form-check-label"
+                                                   for="auditorRole">
+                                                Auditor
+                                            </label>
+
+                                        </div>
+
+                                        <div class="form-check">
+
+                                            <input class="form-check-input"
+                                                   type="radio"
+                                                   name="userRole"
+                                                   id="userRole"
+                                                   value="User">
+
+                                            <label class="form-check-label"
+                                                   for="userRole">
+                                                User
+                                            </label>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+                                <button type="submit"
+                                        class="btn btn-primary w-100 btn-lg">
+                                    Secure Login
+                                </button>
+
+
+                                <p class="text-center mt-4 mb-0">
+
+                                    Don't have an account?
+
+                                    <a href="#register">
+                                        Register Here
+                                    </a>
+
+                                </p>
+
+                            </form>
+
+
+                            <!-- =====================================
+                                 INITIAL ADMIN SETUP
+                            ====================================== -->
+
+                            <div class="text-center mt-4"
+                                 id="initialAdminSetup">
+
+                                <button type="button"
+                                        class="btn btn-outline-light w-100"
+                                        id="showAdminSetupButton">
+
+                                    <i class="bi bi-shield-lock"></i>
+                                    Create Initial Admin Account
+
+                                </button>
+
+
+                                <div id="initialAdminSetupPanel"
+                                     class="mt-4"
+                                     style="display: none;">
+
+                                    <div class="text-center mb-4">
+
+                                        <h4>Initial Admin Setup</h4>
+
+                                        <p>
+                                            Create the first administrator
+                                            account for the NexaID platform.
+                                        </p>
+
+                                    </div>
+
+
+                                    <form id="initialAdminForm">
+
+                                        <div class="mb-3 text-start">
+
+                                            <label for="initialAdminName"
+                                                   class="form-label">
+                                                Full Name
+                                            </label>
+
+                                            <input type="text"
+                                                   class="form-control"
+                                                   id="initialAdminName"
+                                                   placeholder="Enter administrator name"
+                                                   required>
+
+                                        </div>
+
+
+                                        <div class="mb-3 text-start">
+
+                                            <label for="initialAdminEmail"
+                                                   class="form-label">
+                                                Email Address
+                                            </label>
+
+                                            <input type="email"
+                                                   class="form-control"
+                                                   id="initialAdminEmail"
+                                                   placeholder="Enter administrator email"
+                                                   required>
+
+                                        </div>
+
+
+                                        <div class="mb-3 text-start">
+
+                                            <label for="initialAdminUsername"
+                                                   class="form-label">
+                                                Username
+                                            </label>
+
+                                            <input type="text"
+                                                   class="form-control"
+                                                   id="initialAdminUsername"
+                                                   placeholder="Create administrator username"
+                                                   required>
+
+                                        </div>
+
+
+                                        <div class="mb-3 text-start">
+
+                                            <label for="initialAdminPassword"
+                                                   class="form-label">
+                                                Password
+                                            </label>
+
+                                            <input type="password"
+                                                   class="form-control"
+                                                   id="initialAdminPassword"
+                                                   placeholder="Create a password"
+                                                   minlength="8"
+                                                   required>
+
+                                        </div>
+
+
+                                        <div class="mb-4 text-start">
+
+                                            <label for="initialAdminConfirmPassword"
+                                                   class="form-label">
+                                                Confirm Password
+                                            </label>
+
+                                            <input type="password"
+                                                   class="form-control"
+                                                   id="initialAdminConfirmPassword"
+                                                   placeholder="Confirm your password"
+                                                   minlength="8"
+                                                   required>
+
+                                        </div>
+
+
+                                        <button type="submit"
+                                                class="btn btn-primary w-100 btn-lg">
+
+                                            Create Admin Account
+
+                                        </button>
+
+                                    </form>
+
+                                    <p class="small mt-3">
+                                        Initial setup is available only
+                                        before an Admin account exists.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             4. REGISTRATION SECTION
+        ====================================== -->
+
+        <section id="register" class="register-section">
+
+            <div class="container">
+
+                <div class="row justify-content-center">
+
+                    <div class="col-lg-6 col-md-9">
+
+                        <div class="register-card">
+
+                            <div class="text-center mb-4">
+
+                                <h2>Create Your Account</h2>
+
+                                <p>
+                                    Register to create your digital identity
+                                    with NexaID.
+                                </p>
+
+                            </div>
+
+
+                            <form id="registerForm">
+
+                                <div class="mb-3">
+
+                                    <label for="fullName" class="form-label">
+                                        Full Name
+                                    </label>
+
+                                    <input type="text"
+                                           class="form-control"
+                                           id="fullName"
+                                           name="fullName"
+                                           placeholder="Enter your full name"
+                                           autocomplete="name"
+                                           required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label for="registerEmail" class="form-label">
+                                        Email Address
+                                    </label>
+
+                                    <input type="email"
+                                           class="form-control"
+                                           id="registerEmail"
+                                           name="email"
+                                           placeholder="Enter your email"
+                                           autocomplete="email"
+                                           required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label for="registerUsername" class="form-label">
+                                        Username
+                                    </label>
+
+                                    <input type="text"
+                                           class="form-control"
+                                           id="registerUsername"
+                                           name="username"
+                                           placeholder="Create a username"
+                                           autocomplete="username"
+                                           required>
+
+                                </div>
+
+
+                                <div class="mb-3">
+
+                                    <label for="registerPassword" class="form-label">
+                                        Create Password
+                                    </label>
+
+                                    <input type="password"
+                                           class="form-control"
+                                           id="registerPassword"
+                                           name="password"
+                                           placeholder="Create a password"
+                                           autocomplete="new-password"
+                                           required>
+
+                                </div>
+
+
+                                <div class="mb-4">
+
+                                    <label for="confirmPassword" class="form-label">
+                                        Confirm Password
+                                    </label>
+
+                                    <input type="password"
+                                           class="form-control"
+                                           id="confirmPassword"
+                                           name="confirmPassword"
+                                           placeholder="Confirm your password"
+                                           autocomplete="new-password"
+                                           required>
+
+                                </div>
+
+
+                                <!-- ACCOUNT ROLE SELECTION -->
+
+                                <div class="mb-4">
+
+                                    <label for="registerRole" class="form-label">
+                                        Select Account Role
+                                    </label>
+
+                                    <select class="form-select"
+                                            id="registerRole"
+                                            name="role"
+                                            required>
+
+                                        <option value="" selected disabled>
+                                            Choose your role
+                                        </option>
+
+                                        <option value="Admin">Admin</option>
+
+                                        <option value="Manager">Manager</option>
+
+                                        <option value="Auditor">Auditor</option>
+
+                                        <option value="User">User</option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <button type="submit"
+                                        class="btn btn-primary w-100 btn-lg">
+                                    Create Account
+                                </button>
+
+
+                                <p class="text-center mt-4 mb-0">
+
+                                    Already have an account?
+
+                                    <a href="#login">
+                                        Login Here
+                                    </a>
+
+                                </p>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             5. SECURITY FEATURES
+        ====================================== -->
+
+        <section id="security" class="security-section">
+
+            <div class="container">
+
+                <div class="section-heading text-center">
+
+                    <p class="section-tag">OUR SECURITY</p>
+
+                    <h2>Built Around Your Security</h2>
+
+                    <p>
+                        Advanced security concepts to protect digital
+                        identities and assets.
+                    </p>
+
+                </div>
+
+
+                <div class="row g-4 mt-4">
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="feature-card">
+
+                            <div class="feature-icon">
+                                <i class="bi bi-shield-lock-fill"></i>
+                            </div>
+
+                            <h4>Blockchain Authentication</h4>
+
+                            <p>
+                                Supports tamper-resistant identity and
+                                transaction records.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="feature-card">
+
+                            <div class="feature-icon">
+                                <i class="bi bi-fingerprint"></i>
+                            </div>
+
+                            <h4>Decentralized Identity</h4>
+
+                            <p>
+                                Creates a unique Decentralized Identifier
+                                for registered users.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="feature-card">
+
+                            <div class="feature-icon">
+                                <i class="bi bi-shield-check"></i>
+                            </div>
+
+                            <h4>Secure Access Control</h4>
+
+                            <p>
+                                Provides access according to assigned
+                                user roles and permissions.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-lg-3 col-md-6">
+
+                        <div class="feature-card">
+
+                            <div class="feature-icon">
+                                <i class="bi bi-eye-slash-fill"></i>
+                            </div>
+
+                            <h4>Data Privacy</h4>
+
+                            <p>
+                                Promotes controlled sharing and protection
+                                of digital identity information.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             6. ABOUT THE PLATFORM
+        ====================================== -->
+
+        <section id="about" class="about-section">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6">
+
+                        <p class="section-tag">
+                            ABOUT NEXAID
+                        </p>
+
+                        <h2>
+                            A Smarter Way to Manage
+                            Digital Identity
+                        </h2>
+
+                        <p>
+                            NexaID is a blockchain-based secure platform
+                            for identity management, access control and
+                            digital asset management.
+                        </p>
+
+                        <p>
+                            The platform aims to give users greater control
+                            over their digital identities while providing
+                            transparent and permission-based access to
+                            digital resources.
+                        </p>
+
+                    </div>
+
+
+                    <div class="col-lg-6">
+
+                        <div class="about-content">
+
+                            <div class="about-item">
+                                <h5>01. Digital Identity Management</h5>
+
+                                <p>
+                                    Generate and manage unique decentralized
+                                    identities for registered users.
+                                </p>
+                            </div>
+
+
+                            <div class="about-item">
+                                <h5>02. Digital Asset Management</h5>
+
+                                <p>
+                                    Register digital assets and generate
+                                    unique asset identifiers.
+                                </p>
+                            </div>
+
+
+                            <div class="about-item">
+                                <h5>03. Role-Based Permissions</h5>
+
+                                <p>
+                                    Assign Admin, Manager, Auditor and User roles,
+                                    with Managers receiving only the permissions
+                                    assigned by Admin.
+                                </p>
+                            </div>
+
+
+                            <div class="about-item">
+                                <h5>04. Access Request Management</h5>
+
+                                <p>
+                                    Allow access requests to be checked
+                                    and granted or denied according
+                                    to permissions.
+                                </p>
+                            </div>
+
+
+                            <div class="about-item">
+                                <h5>05. Transparent Transaction Records</h5>
+
+                                <p>
+                                    Maintain records of valid transactions
+                                    and platform activities.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             7. CONTACT SECTION
+        ====================================== -->
+
+        <section id="contact" class="contact-section">
+
+            <div class="container">
+
+                <div class="section-heading text-center">
+
+                    <p class="section-tag">GET IN TOUCH</p>
+
+                    <h2>Contact Us</h2>
+
+                    <p>
+                        Have questions about NexaID?
+                        Send us a message.
+                    </p>
+
+                </div>
+
+
+                <div class="row justify-content-center">
+
+                    <div class="col-lg-7">
+
+                        <form id="contactForm" class="contact-form">
+
+                            <div class="mb-3">
+
+                                <label for="contactName" class="form-label">
+                                    Your Name
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="contactName"
+                                       placeholder="Enter your name"
+                                       required>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label for="contactEmail" class="form-label">
+                                    Your Email
+                                </label>
+
+                                <input type="email"
+                                       class="form-control"
+                                       id="contactEmail"
+                                       placeholder="Enter your email"
+                                       required>
+
+                            </div>
+
+
+                            <div class="mb-3">
+
+                                <label for="contactMessage" class="form-label">
+                                    Message
+                                </label>
+
+                                <textarea class="form-control"
+                                          id="contactMessage"
+                                          rows="4"
+                                          placeholder="Write your message"
+                                          required></textarea>
+
+                            </div>
+
+
+                            <button type="submit"
+                                    class="btn btn-primary w-100">
+                                Send Message
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         8. FOOTER
+    ====================================== -->
+
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+
+                    <h3>NexaID</h3>
+
+                    <p>
+                        Blockchain-Based Secure Platform for Identity,
+                        Access Control and Digital Asset Management.
+                    </p>
+
+                </div>
+
+
+                <div class="col-lg-4">
+
+                    <h5>Quick Links</h5>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a href="#home">Home</a>
+                        </li>
+
+                        <li>
+                            <a href="#about">About Us</a>
+                        </li>
+
+                        <li>
+                            <a href="#security">Security</a>
+                        </li>
+
+                        <li>
+                            <a href="#contact">Contact Us</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <div class="col-lg-4">
+
+                    <h5>Legal Information</h5>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a href="#privacy">Privacy Policy</a>
+                        </li>
+
+                        <li>
+                            <a href="#terms">Terms and Conditions</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <hr>
+
+
+            <div class="text-center">
+
+                <p class="mb-0">
+                    &copy; 2026 NexaID. All Rights Reserved.
+                </p>
+
+                <p class="footer-tagline">
+                    Own your identity. Prove it. Never expose it.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
